@@ -16,7 +16,7 @@
 	<version>1.0.1</version>
 	<description>
 	<![CDATA[
-
+	¡Bienvenido a SliderAgs! Módulo de slider para Joomla que muestra imágenes en carrusel con efectos, duración, navegación y autoplay configurables. Desarrollado por Alvin Gil ❤️
 	]]>
 	</description>
 
@@ -26,6 +26,7 @@
 		<folder>tmpl</folder>
 		<folder>assets</folder>
 		<folder>form</folder>
+		<folder>language</folder>
 	</files>
 
 	<languages>

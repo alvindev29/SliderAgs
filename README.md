@@ -1,5 +1,5 @@
 <div id="header" align="left">
-<img alt="Static Badge" src="https://img.shields.io/badge/version-1.0.0-blue">
+<img alt="Static Badge" src="https://img.shields.io/badge/version-1.0.1-blue">
 
 <img alt="Static Badge" src="https://img.shields.io/badge/compatibilty%20joomla%205-8A2BE2">
 
