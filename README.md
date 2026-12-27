@@ -49,6 +49,13 @@
 </ul>
 
 
+<h2>Version [1.0.2] - 2026-12-27</h2>
+<ul>
+<li><b>[actualizado]</b>idiomas, encabezado y descripción del módulo.
+</li>
+</ul>
+
+
 <h2>Licencia y derecho de autor </h2>
  
 <p>este módulo es software libre bajo la licencia GNU LESSER GENERAL PUBLIC license. Copyright (C) 2024 Alvin Gil Saldaña todos los derechos reservados.</p>
